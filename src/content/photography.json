@@ -413,8 +413,8 @@
       "category": "mignardises",
       "file": "/images/siray-mignardises-assortiment-ca4da982.webp",
       "label": "Mousse au chocolat façon liégeois",
-      "position": "50% 50%",
-      "zoom": 1
+      "position": "60.411% 0%",
+      "zoom": 1.1376
     },
     {
       "alt": "Layer cake ivoire décoré de coquillages et de fleurs roses",
@@ -661,10 +661,10 @@
       "zoom": 1
     },
     {
-      "file": "/src/assets/uploads/20261128-9c680430c425.webp",
       "alt": "Un layer cake rectangulaire sublimé par une généreuse décoration de fruits frais de saison, entre figues, fruits rouges et délicates touches de gourmandise.",
-      "label": "Wedding cake",
       "category": "layer-cakes",
+      "file": "/src/assets/uploads/20261128-9c680430c425.webp",
+      "label": "Wedding cake",
       "position": "52.617% 81.117%",
       "zoom": 1.1233
     }
