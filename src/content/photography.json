@@ -14,7 +14,7 @@
       "category": "layer-cakes",
       "file": "/src/assets/uploads/20261128-9c680430c425.webp",
       "label": "Wedding cake",
-      "position": "52.617% 81.117%",
+      "position": "52.617% 71%",
       "zoom": 1.1233
     },
     {
@@ -94,7 +94,7 @@
         "category": "bento-cakes",
         "file": "/images/siray-bento-rubans-1d8a5a95.webp",
         "label": "Bento cake aux rubans blancs",
-        "position": "50% 50%",
+        "position": "0% 0%",
         "zoom": 1
       },
       "home": {
@@ -343,7 +343,8 @@
       "category": "cupcakes",
       "file": "/images/siray-cupcake-presentoir-4d5a78f3.webp",
       "label": "Petite douceur à partager",
-      "position": "50% 58%"
+      "position": "50% 58%",
+      "trashed": true
     },
     {
       "alt": "Brunch box ouverte avec des tartines, des fruits et des fromages",
